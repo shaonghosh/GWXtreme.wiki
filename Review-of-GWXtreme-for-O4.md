@@ -18,10 +18,20 @@ $$
 
 where, $p(\vec{\gamma})$ encodes our apriori knowledge based on nuclear physics and observations and $\tilde{\Lambda}(\bar{\mathcal{M}_i},q,\vec{\gamma})$ is the EoS imposed deterministic relationship between mass and tidal parameters, only this time conditional on the EoS hyper-parameters.
 
+## Real events (GW170817 and GW190425)
+
+**Comparison with un-approximated inference by LALInference (for 170817):**
+### Model seelection [[1]](#[1])
+
+### Parametrized EoS inference [[2]](#[2])
+
 ## Simulation Study
 
+### Model seelection [[1]](#[1])
 
-## Real events (GW170817 and GW190425)
+### Parametrized EoS inference [[2]](#[2])
+
+
 
 ## Running the Code
 
